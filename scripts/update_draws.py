@@ -3,7 +3,7 @@
 import json, pathlib, urllib.request, datetime, sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 PATH=ROOT/'lotto-results.json'
-URLS=['https://smok95.github.io/lotto/results/all.json','https://papaya5rhw1984.github.io/lotto-data/all.json']
+URLS=['https://smok95.github.io/lotto/results/all.json','https://raw.githubusercontent.com/smok95/lotto/main/results/all.json','https://papaya5rhw1984.github.io/lotto-data/all.json']
 def integer(v):
     try:
         if isinstance(v,bool) or v is None or str(v).strip()=='': return None
@@ -21,9 +21,11 @@ def normalize(r):
     if isinstance(nums,dict):nums=list(nums.values())
     if not isinstance(nums,list):nums=[first(r,f'drwtNo{i}',f'num{i}') for i in range(1,7)]
     nums=[integer(n) for n in nums]
-    bonus=integer(first(r,'bnusNo','bonus','bonus_number'))
-    winners=integer(first(r,'firstPrzwnerCo','first_prize_winners','firstPrizeWinners'))
-    prize=integer(first(r,'firstWinamnt','first_prize_amount_krw','firstPrizeAmount'))
+    bonus=integer(first(r,'bnusNo','bonus','bonus_number','bonus_no'))
+    divs=r.get('divisions') if isinstance(r.get('divisions'),list) else []
+    top=divs[0] if divs and isinstance(divs[0],dict) else {}
+    winners=integer(first(r,'firstPrzwnerCo','first_prize_winners','firstPrizeWinners')) or integer(first(top,'winners','winnerCount'))
+    prize=integer(first(r,'firstWinamnt','first_prize_amount_krw','firstPrizeAmount')) or integer(first(top,'prize','amount'))
     if not(no and len(nums)==6 and all(n is not None and 1<=n<=45 for n in nums) and len(set(nums))==6 and bonus and 1<=bonus<=45 and bonus not in nums and winners is not None and winners>=0 and prize is not None and prize>=0):return None
     return {'round':no,'numbers':nums,'bonus':bonus,'first_prize_winners':winners,'first_prize_amount_krw':prize}
 def extract(payload):
@@ -47,7 +49,8 @@ def main():
             print('유효한 데이터 없음:',url)
         except Exception as e:print('접속 실패:',url,type(e).__name__,str(e)[:120])
     if not downloaded:
-        print('새 데이터 확인 실패: 기존 lotto-results.json 유지');return
+        print('새 데이터 확인 실패: 기존 lotto-results.json 유지')
+        sys.exit(1)  # 공개 자료를 모두 읽지 못하면 워크플로에서 실패로 보이게 합니다
     new=0;conflicts=0
     for r in downloaded:
         old=existing.get(r['round'])
