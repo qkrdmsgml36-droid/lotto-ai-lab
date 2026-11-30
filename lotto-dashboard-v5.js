@@ -22,7 +22,7 @@
     #lal-v4 .lal-top-item:last-child{border:0}#lal-v4 .lal-rank{width:25px;height:25px;border-radius:50%;background:#dcecff;color:#1457ae;font-size:12px;font-weight:800;display:grid;place-items:center}
     #lal-v4 .lal-top-item strong{font-size:13px}#lal-v4 .lal-top-item small{display:block;color:#72859a;font-size:11px;margin-top:4px;overflow-wrap:anywhere}#lal-v4 .lal-top-count{font-size:13px;font-weight:800;color:#1457ae}
     #lal-v4 .lal-status{background:#fff9ed;border:1px solid #f5e6bd;border-radius:12px;padding:11px 13px;font-size:12px;color:#7d5b24;line-height:1.65}
-    #lal-v4 .lal-hidden{display:none!important}@media(max-width:760px){#lal-v4 .lal-layout{grid-template-columns:1fr}#lal-v4 .lal-hero{padding:20px}#lal-v4 .lal-panel{padding:14px}#lal-v4 .lal-map-shell object{height:340px;min-height:290px}#lal-v4 .lal-stat{padding:11px 5px}#lal-v4 .lal-region{padding:8px 10px}}
+    .lal-hidden{display:none!important}@media(max-width:760px){#lal-v4 .lal-layout{grid-template-columns:1fr}#lal-v4 .lal-hero{padding:20px}#lal-v4 .lal-panel{padding:14px}#lal-v4 .lal-map-shell object{height:340px;min-height:290px}#lal-v4 .lal-stat{padding:11px 5px}#lal-v4 .lal-region{padding:8px 10px}}
   `;
   function el(tag, className, content) {
     const node = document.createElement(tag);
