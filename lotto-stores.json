@@ -1,94 +1,122 @@
 {
-  "round": 1252,
-  "checked_at": "2026-11-30T23:09:51+00:00",
-  "source": "https://smok95.github.io/lotto/winning-stores/1252.json",
-  "scope": "제1252회 1등 배출 판매점(오프라인) 공개 자료. 인터넷 구매 당첨은 online_first_winners로 집계.",
+  "round": 1253,
+  "checked_at": "2026-12-05T21:23:39+00:00",
+  "source": "https://smok95.github.io/lotto/winning-stores/1253.json",
+  "scope": "제1253회 1등 배출 판매점(오프라인) 공개 자료. 인터넷 구매 당첨은 online_first_winners로 집계.",
   "first_prize_games": 16,
-  "online_first_winners": 3,
-  "store_count": 12,
+  "online_first_winners": 0,
+  "store_count": 16,
   "stores": [
     {
-      "name": "공근로또",
-      "address": "강원 횡성군 학담시장1길 8 1층 CU",
-      "method": "수동",
+      "name": "유천복권방",
+      "address": "강원 강릉시 선수촌로 79-29 104호",
+      "method": "반자동",
       "region": "강원",
-      "wins": 2
+      "wins": 1
     },
     {
-      "name": "달콤 설레임",
-      "address": "경기 남양주시 먹갓로 23 2호",
+      "name": "로또24시편의점",
+      "address": "경기 안산시 단원구 달미로 85 1층101호",
       "method": "수동",
       "region": "경기",
       "wins": 1
     },
     {
-      "name": "삼성복권방",
-      "address": "경기 동두천시 어수로 100-1",
+      "name": "바로전산",
+      "address": "경기 광명시 오리로 1000 (광명동)",
       "method": "자동",
       "region": "경기",
       "wins": 1
     },
     {
-      "name": "씨유 옥정인생역전점",
-      "address": "경기 양주시 화합로 1657 1층 108호(율정동)",
-      "method": "자동",
-      "region": "경기",
-      "wins": 1
-    },
-    {
-      "name": "경남슈퍼",
-      "address": "경남 창원시 마산합포구 용마로 88-1",
+      "name": "함안 복권방",
+      "address": "경남 함안군 함안대로 552 1층",
       "method": "자동",
       "region": "경남",
       "wins": 1
     },
     {
-      "name": "다이아복권",
-      "address": "전남광주 서구 운천로 129 1층",
+      "name": "불국사명당복권",
+      "address": "경북 경주시 산업로 3033",
       "method": "수동",
+      "region": "경북",
+      "wins": 1
+    },
+    {
+      "name": "대박나라",
+      "address": "전남광주 광산구 월곡산정로 7 1층",
+      "method": "자동",
       "region": "광주",
       "wins": 1
     },
     {
-      "name": "동일통신",
-      "address": "부산 해운대구 선수촌로 16",
-      "method": "수동",
+      "name": "정부청사복권",
+      "address": "대전 서구 대덕대로 325 스타게이트씨네몰1층1호",
+      "method": "자동",
+      "region": "대전",
+      "wins": 1
+    },
+    {
+      "name": "광땡복권",
+      "address": "부산 동구 초량중로 72",
+      "method": "자동",
       "region": "부산",
       "wins": 1
     },
     {
-      "name": "남대문회현역가판15호",
-      "address": "서울 중구 퇴계로 45-2 가판",
+      "name": "원바이원",
+      "address": "부산 중구 흑교로 18",
+      "method": "자동",
+      "region": "부산",
+      "wins": 1
+    },
+    {
+      "name": "로또박사",
+      "address": "서울 서대문구 통일로 169",
       "method": "자동",
       "region": "서울",
       "wins": 1
     },
     {
-      "name": "우성슈퍼",
-      "address": "서울 강동구 구천면로 371",
-      "method": "반자동",
+      "name": "스파",
+      "address": "서울 노원구 동일로 1493 주공10단지종합상가111",
+      "method": "자동",
       "region": "서울",
       "wins": 1
     },
     {
-      "name": "명촌현대CU로또판매점",
-      "address": "울산 북구 명촌10길 24",
-      "method": "자동",
+      "name": "일등명당로또방",
+      "address": "서울 성북구 화랑로 61 1층 2호(하월곡동)",
+      "method": "수동",
+      "region": "서울",
+      "wins": 1
+    },
+    {
+      "name": "한삼인 홍제역점",
+      "address": "서울 서대문구 통일로 457",
+      "method": "수동",
+      "region": "서울",
+      "wins": 1
+    },
+    {
+      "name": "이마트24울산삼산본동점",
+      "address": "울산 남구 돋질로 445",
+      "method": "수동",
       "region": "울산",
       "wins": 1
     },
     {
-      "name": "아이러브마트복권방",
-      "address": "울산 중구 유곡로 19-1",
+      "name": "흥건슈퍼",
+      "address": "전북 전주시 완산구 거마평로 25 흥건슈퍼",
       "method": "자동",
-      "region": "울산",
+      "region": "전북",
       "wins": 1
     },
     {
-      "name": "로또 가경뜨란채",
-      "address": "충북 청주시 흥덕구 풍년로 58 편의점",
-      "method": "자동",
-      "region": "충북",
+      "name": "시민슈퍼",
+      "address": "충남 서산시 문화로 51 102호",
+      "method": "수동",
+      "region": "충남",
       "wins": 1
     }
   ]
