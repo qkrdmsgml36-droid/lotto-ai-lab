@@ -1,9 +1,23 @@
 {
   "source": "사용자 제공 엑셀 및 공개 회차 데이터 (자동 갱신된 회차 포함)",
   "source_file": "로또 회차별 당첨번호_20261018232229.xlsx",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-20",
   "scope": "회차별 당첨번호/1등 게임수/당첨금; 판매점 데이터와 별도. 출처 간 불일치 시 기존 자료 유지.",
   "draws": [
+    {
+      "round": 1255,
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27,
+      "first_prize_winners": 14,
+      "first_prize_amount_krw": 2038660849
+    },
     {
       "round": 1254,
       "numbers": [
